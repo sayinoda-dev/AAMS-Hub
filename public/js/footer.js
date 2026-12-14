@@ -19,11 +19,11 @@ function mountGlobalFooter() {
         who is passionate about solving real-world problems.
       </p>
       <nav class="site-footer__social" aria-label="Social links">
-        <a href="#" aria-label="Instagram">${FOOTER_SVG.instagram}</a>
-        <a href="#" aria-label="Telegram">${FOOTER_SVG.telegram}</a>
-        <a href="#" aria-label="LinkedIn">${FOOTER_SVG.linkedin}</a>
-        <a href="#" aria-label="TikTok">${FOOTER_SVG.tiktok}</a>
-        <a href="#" aria-label="GitHub">${FOOTER_SVG.github}</a>
+        <a href="https://www.instagram.com/sayinodathe1" aria-label="Instagram">${FOOTER_SVG.instagram}</a>
+        <a href="https://t.me/sayinoda1" aria-label="Telegram">${FOOTER_SVG.telegram}</a>
+        <a href="https://www.linkedin.com/in/adoniyas-sintayehu-61b388434" aria-label="LinkedIn">${FOOTER_SVG.linkedin}</a>
+        <a href="https://www.tiktok.com/@sayinoda" aria-label="TikTok">${FOOTER_SVG.tiktok}</a>
+        <a href="https://github.com/sayinoda-dev" aria-label="GitHub">${FOOTER_SVG.github}</a>
       </nav>
     </div>`;
   document.body.appendChild(footer);
